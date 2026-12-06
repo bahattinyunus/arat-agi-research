@@ -149,3 +149,7 @@ arat-agi-research/
 ---
 
 *© 2026 Arat. All rights reserved. Building the mind of tomorrow, today.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
