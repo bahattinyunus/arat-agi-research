@@ -1,5 +1,8 @@
 # Arat AGI Research (arat-agi-research)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![Arat AGI Banner](assets/arat_agi_banner.jpg)
 
 [![Arat Enterprise](https://img.shields.io/badge/Arat-Research%20Division-000000?style=for-the-badge&logo=spacex)](#)
